@@ -1,4 +1,4 @@
-# Modellazione wc e bidet
+![](labmod17_ex3/img/tutorial/00c7e8da-c953-498a-b867-22d4b4e46b5a.jpg)# Modellazione wc e bidet
 ![](labmod17_ex3/img/tutorial/Schermata 2018-01-27 alle 15.52.09.png)
 ### Dopo aver messo le immagini dei disegni progettuali del wc e del bidet, ho lavorato sulla loro sezione, ricalcandone il profilo. 
 ### Successivamente, ho estruso uno dei lati e ho iniziato a lavorare frontalmente, ricreando il profilo dell’oggetto (ho lavorato su metà oggetto). 
